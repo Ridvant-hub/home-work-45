@@ -1,0 +1,10 @@
+import { configureStore } from "@reduxjs/toolkit";
+import themeReducer from "./slices/themeSlice";
+import usersReducer from "./slices/usersSlice";
+
+export const store = configureStore({
+  reducer: {
+    theme: themeReducer,
+    users: usersReducer,
+  },
+});
